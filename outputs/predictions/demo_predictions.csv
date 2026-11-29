@@ -1,0 +1,4 @@
+title,mileage,engine_capacity,transmission,body_type,predicted_price_PKR,predicted_price_lacs
+Honda Civic Oriel 1.8 i-VTEC CVT 2019,"45,000 km",1800 cc,Automatic,Sedan,4386230.0,43.86
+Suzuki Mehran VXR Euro II 2015,"85,000 km",800 cc,Manual,Hatchback,801756.0,8.02
+Toyota Fortuner 2.7 VVTi 2013,"110,000 km",2700 cc,Automatic,SUV,5420637.0,54.21
